@@ -1,0 +1,16 @@
+{
+  "name": "personal-blog-web",
+  "version": "1.0.0",
+  "description": "A minimalistic, server-rendered personal blog with Markdown storage, EJS templates, and HTTP Basic Auth.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^4.21.2",
+    "marked": "^15.0.0"
+  },
+  "license": "MIT"
+}
