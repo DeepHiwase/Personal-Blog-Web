@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%= title %> — Personal Blog</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="site-header">
+        <h1 class="site-title"><a href="/home">Personal Blog</a></h1>
+        <div class="header-actions">
+          <% if (typeof isAdmin !== "undefined" && isAdmin) { %>
+            <a class="nav-link" href="/home">View Blog</a>
+            <a class="nav-link" href="/new">+ Add</a>
+          <% } else { %>
+            <a class="nav-link" href="/admin">Admin</a>
+          <% } %>
+        </div>
+      </header>
+      <main>

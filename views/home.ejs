@@ -1,0 +1,16 @@
+<%- include("partials/header", { title: "Home", isAdmin: false }) %>
+
+<% if (articles.length === 0) { %>
+  <p class="empty-state">No articles published yet.</p>
+<% } else { %>
+  <ul class="article-list">
+    <% articles.forEach((article) => { %>
+      <li class="article-row">
+        <a class="article-link" href="/article/<%= article.id %>"><%= article.title %></a>
+        <span class="article-date"><%= article.formattedDate %></span>
+      </li>
+    <% }) %>
+  </ul>
+<% } %>
+
+<%- include("partials/footer") %>

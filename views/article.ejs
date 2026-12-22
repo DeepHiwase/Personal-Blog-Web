@@ -1,0 +1,16 @@
+<%- include("partials/header", { title: article.title, isAdmin: false }) %>
+
+<article>
+  <header class="article-header">
+    <h2 class="article-title"><%= article.title %></h2>
+    <p class="article-date"><%= article.formattedDate %></p>
+  </header>
+
+  <div class="prose">
+    <%- article.html %>
+  </div>
+</article>
+
+<a class="back-link" href="/home">&larr; Back to all articles</a>
+
+<%- include("partials/footer") %>

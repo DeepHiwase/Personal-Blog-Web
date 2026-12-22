@@ -1,0 +1,21 @@
+<%- include("partials/header", { title: "Admin Dashboard", isAdmin: true }) %>
+
+<% if (articles.length === 0) { %>
+  <p class="empty-state">No articles yet. Click <strong>+ Add</strong> to publish your first article.</p>
+<% } else { %>
+  <ul class="article-list">
+    <% articles.forEach((article) => { %>
+      <li class="article-row">
+        <a class="article-link" href="/article/<%= article.id %>"><%= article.title %></a>
+        <div class="admin-row-actions">
+          <a class="action-link" href="/edit/<%= article.id %>">Edit</a>
+          <form class="inline-form" action="/delete/<%= article.id %>" method="POST">
+            <button class="action-btn danger" type="submit">Delete</button>
+          </form>
+        </div>
+      </li>
+    <% }) %>
+  </ul>
+<% } %>
+
+<%- include("partials/footer") %>

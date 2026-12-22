@@ -1,0 +1,31 @@
+<%- include("partials/header", { title: "New Article", isAdmin: true }) %>
+
+<h2 class="form-title">New Article</h2>
+
+<% if (typeof error !== "undefined" && error) { %>
+  <div class="error-banner"><%= error %></div>
+<% } %>
+
+<form class="blog-form" action="/new" method="POST">
+  <div class="field">
+    <label for="title">Article Title</label>
+    <input id="title" name="title" type="text" value="<%= values.title %>" required />
+  </div>
+
+  <div class="field">
+    <label for="date">Publishing Date</label>
+    <input id="date" name="date" type="date" value="<%= values.date %>" required />
+  </div>
+
+  <div class="field">
+    <label for="content">Content (Markdown)</label>
+    <textarea id="content" name="content" placeholder="Write your article in Markdown..." required><%= values.content %></textarea>
+  </div>
+
+  <div class="form-actions">
+    <button class="btn" type="submit">Publish</button>
+    <a class="btn btn-secondary" href="/admin">Cancel</a>
+  </div>
+</form>
+
+<%- include("partials/footer") %>
