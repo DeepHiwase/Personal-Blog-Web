@@ -2,6 +2,8 @@
 
 A minimalistic, server-rendered personal blog where you can write, publish, edit, and delete articles stored as Markdown files on the filesystem.
 
+Project URL: https://roadmap.sh/projects/personal-blog
+
 ## Sections & Pages
 
 ### Guest Section (Public)
@@ -20,6 +22,20 @@ A minimalistic, server-rendered personal blog where you can write, publish, edit
 - **Templating Engine**: **EJS** (`ejs`) — plain JavaScript inside HTML templates with partials.
 - **Frontend & Styling**: Pure HTML + CSS (no client-side JavaScript required) with minimalistic typography and dedicated Markdown prose styles (headings, blockquotes, code blocks, lists, links).
 - **Authentication**: **HTTP Basic Authentication** on `/admin`, `/new`, and `/edit/:id` — triggers the native browser username/password popup without needing a separate login page.
+
+## Screenshots
+
+### Home Page
+![Home Page](public/images/home.png)
+
+### Admin Dashboard
+![Admin Dashboard](public/images/admin.png)
+
+### New Article
+![New Article](public/images/new-article.png)
+
+### Update Article
+![Update Article](public/images/edit-article.png)
 
 ## Planned Project Structure
 
